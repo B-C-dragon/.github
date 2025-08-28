@@ -1,4 +1,5 @@
-# .github
+# Legend Story: Codarkle - Haze Spark
+
 In the infinite digital expanse of Code World, lines of code formed mountains, rivers flowed like streams of encrypted data, and the sky shimmered with floating algorithms. Every citizen here was a Coderborn, born from code itself, capable of bending the world through programming.
 
 Among them was a mysterious figure known as Haze Spark, alias Codarkle. Unlike ordinary Coderborns, Haze’s code was wrapped in layers of hidden functions—so secret that even the elders couldn’t fully trace them. Legends said whoever decoded Haze’s lines would unlock the Core of Code, a power capable of rewriting reality itself.
